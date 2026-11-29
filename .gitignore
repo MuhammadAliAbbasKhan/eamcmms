@@ -1,0 +1,21 @@
+node_modules
+dist
+dist-ssr
+*.local
+.vscode
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.sqlite3
+venv/
+env/
+ENV/
+.env
